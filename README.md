@@ -1,6 +1,6 @@
 ## About
 
-- 🔭 I am a passionate cryptography engineer and engineering manager. ⚡
+- 🔭 I am a passionate cryptography engineer and engineering manager.
 
 ![Computer Science](https://img.shields.io/badge/-Computer%20Science-333333?style=flat&logo=academia)
 ![Cryptography](https://img.shields.io/badge/-Cryptography-333333?style=flat&logo=lock)
